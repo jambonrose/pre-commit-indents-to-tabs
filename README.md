@@ -19,7 +19,7 @@ The code below demonstrates a minimal configuration for usage in
 - repo: https://github.com/oliv5/pre-commit-indents-to-spaces
   rev: v0.0.1
   hooks:
-      - id: indents-to-tabs
+      - id: indents-to-spaces
         args: ["--spaces=4"]
 ```
 
@@ -30,7 +30,7 @@ replace each indent by 8 spaces characters instead of the default 4.
 - repo: https://github.com/oliv5/pre-commit-indents-to-spaces
   rev: v0.0.1
   hooks:
-      - id: indents-to-tabs
+      - id: indents-to-spaces
         args: ["--spaces=8"]
 ```
 
